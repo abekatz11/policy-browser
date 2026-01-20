@@ -242,7 +242,7 @@ const App = (function() {
             const displayText = getTocDisplayText(section);
 
             return `
-                <li class="toc-item toc-depth-${depth} toc-type-${section.type}${hasChildren ? ' has-children' : ''}">
+                <li class="toc-item toc-depth-${depth} toc-type-${section.type}${hasChildren ? ' has-children collapsed' : ''}">
                     <div class="toc-item-content">
                         ${hasChildren ? '<span class="toc-toggle">&#9660;</span>' : ''}
                         <a href="#${section.id}" class="toc-link" data-section-id="${section.id}">
