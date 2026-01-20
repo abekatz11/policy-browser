@@ -6,25 +6,27 @@
 const App = (function() {
     // Available policies
     const POLICIES = {
-        'eu-dma': { name: 'EU Digital Markets Act', folder: 'eu-dma' },
-        'us-cda': { name: 'US Communications Decency Act', folder: 'us-cda' }
+        'eu-dma': { name: 'EU Digital Markets Act', folder: 'eu-dma', jurisdiction: 'EU' },
+        'us-cda': { name: 'US Communications Decency Act', folder: 'us-cda', jurisdiction: 'US' }
     };
 
     // Current state
     let currentPolicy = null;
     let currentCaseLaw = null;
     let currentCommentary = null;
-    let currentPolicyId = 'eu-dma';
+    let currentPolicyId = null;
 
     // DOM element references
     const elements = {
-        tocContainer: null,
-        contentContainer: null,
-        relatedPanel: null,
-        searchInput: null,
-        policyTitle: null,
-        policySelector: null,
-        annotationModal: null,
+        policyList: null,           // #policy-list
+        detailPlaceholder: null,    // #detail-placeholder
+        detailContent: null,        // #detail-content
+        detailHeader: null,         // #detail-header
+        tocPanel: null,             // #toc-panel
+        contentPanel: null,         // #content-panel
+        relatedContent: null,       // #related-content
+        searchInput: null,          // #search-input
+        modal: null,                // #modal
         stanceFilter: null,
         authorTypeFilter: null
     };
@@ -34,51 +36,82 @@ const App = (function() {
      */
     async function init() {
         // Cache DOM elements
-        elements.tocContainer = document.getElementById('toc-container');
-        elements.contentContainer = document.getElementById('content-container');
-        elements.relatedPanel = document.getElementById('related-panel');
+        elements.policyList = document.getElementById('policy-list');
+        elements.detailPlaceholder = document.getElementById('detail-placeholder');
+        elements.detailContent = document.getElementById('detail-content');
+        elements.detailHeader = document.getElementById('detail-header');
+        elements.tocPanel = document.getElementById('toc-panel');
+        elements.contentPanel = document.getElementById('content-panel');
+        elements.relatedContent = document.getElementById('related-content');
         elements.searchInput = document.getElementById('search-input');
-        elements.policyTitle = document.getElementById('policy-title');
-        elements.policySelector = document.getElementById('policy-selector');
-        elements.annotationModal = document.getElementById('annotation-modal');
-        elements.stanceFilter = document.getElementById('stance-filter');
-        elements.authorTypeFilter = document.getElementById('author-type-filter');
-
-        // Initialize policy selector
-        initPolicySelector();
-
-        // Check URL for policy parameter
-        const urlParams = new URLSearchParams(window.location.search);
-        const policyParam = urlParams.get('policy');
-        if (policyParam && POLICIES[policyParam]) {
-            currentPolicyId = policyParam;
-            if (elements.policySelector) {
-                elements.policySelector.value = currentPolicyId;
-            }
-        }
+        elements.modal = document.getElementById('modal');
 
         // Set up event listeners
         setupEventListeners();
 
-        // Load data
-        await loadPolicyData(currentPolicyId);
+        // Render policy list
+        renderPolicyList();
 
-        // Handle initial hash
-        handleHashChange();
+        // Check URL for policy parameter and auto-select
+        const urlParams = new URLSearchParams(window.location.search);
+        const policyParam = urlParams.get('policy');
+        if (policyParam && POLICIES[policyParam]) {
+            await selectPolicy(policyParam);
+        }
+
+        // Handle initial hash (if policy was selected)
+        if (currentPolicyId) {
+            handleHashChange();
+        }
     }
 
     /**
-     * Initialize policy selector dropdown
+     * Render the policy list in the left panel
      */
-    function initPolicySelector() {
-        if (!elements.policySelector) return;
+    function renderPolicyList() {
+        if (!elements.policyList) return;
 
-        // Populate options
-        elements.policySelector.innerHTML = Object.entries(POLICIES)
-            .map(([id, info]) => `<option value="${id}">${info.name}</option>`)
-            .join('');
+        elements.policyList.innerHTML = Object.entries(POLICIES)
+            .map(([id, info]) => `
+                <div class="policy-row${id === currentPolicyId ? ' selected' : ''}"
+                     data-policy-id="${id}">
+                    <div class="policy-row-title">${info.name}</div>
+                    <div class="policy-row-meta">
+                        <span class="policy-row-jurisdiction">${info.jurisdiction}</span>
+                    </div>
+                </div>
+            `).join('');
 
-        elements.policySelector.value = currentPolicyId;
+        // Add click handlers
+        elements.policyList.querySelectorAll('.policy-row').forEach(row => {
+            row.addEventListener('click', () => selectPolicy(row.dataset.policyId));
+        });
+    }
+
+    /**
+     * Select and load a policy
+     * @param {string} policyId - Policy ID to select
+     */
+    async function selectPolicy(policyId) {
+        if (!POLICIES[policyId]) return;
+        if (policyId === currentPolicyId && currentPolicy) return;
+
+        // Update selection UI in policy list
+        elements.policyList.querySelectorAll('.policy-row').forEach(row => {
+            row.classList.toggle('selected', row.dataset.policyId === policyId);
+        });
+
+        // Show detail panel, hide placeholder
+        elements.detailPlaceholder.style.display = 'none';
+        elements.detailContent.style.display = 'flex';
+
+        // Update URL
+        const url = new URL(window.location);
+        url.searchParams.set('policy', policyId);
+        window.history.pushState({}, '', url);
+
+        // Load and render the policy
+        await loadPolicyData(policyId);
     }
 
     /**
@@ -90,32 +123,17 @@ const App = (function() {
             elements.searchInput.addEventListener('input', debounce(handleSearch, 300));
         }
 
-        // Policy selector
-        if (elements.policySelector) {
-            elements.policySelector.addEventListener('change', (e) => {
-                switchPolicy(e.target.value);
-            });
-        }
-
         // Hash changes for deep linking
         window.addEventListener('hashchange', handleHashChange);
 
         // Text selection for annotations
         document.addEventListener('mouseup', handleTextSelection);
 
-        // Filters
-        if (elements.stanceFilter) {
-            elements.stanceFilter.addEventListener('change', renderRelatedPanel);
-        }
-        if (elements.authorTypeFilter) {
-            elements.authorTypeFilter.addEventListener('change', renderRelatedPanel);
-        }
-
         // Close modal on outside click
-        if (elements.annotationModal) {
-            elements.annotationModal.addEventListener('click', (e) => {
-                if (e.target === elements.annotationModal) {
-                    closeAnnotationModal();
+        if (elements.modal) {
+            elements.modal.addEventListener('click', (e) => {
+                if (e.target === elements.modal) {
+                    closeModal();
                 }
             });
         }
@@ -123,26 +141,9 @@ const App = (function() {
         // Keyboard shortcuts
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
-                closeAnnotationModal();
+                closeModal();
             }
         });
-    }
-
-    /**
-     * Switch to a different policy
-     * @param {string} policyId - Policy ID to switch to
-     */
-    async function switchPolicy(policyId) {
-        if (!POLICIES[policyId] || policyId === currentPolicyId) return;
-
-        // Update URL without reloading
-        const url = new URL(window.location);
-        url.searchParams.set('policy', policyId);
-        url.hash = '';
-        window.history.pushState({}, '', url);
-
-        // Load the new policy
-        await loadPolicyData(policyId);
     }
 
     /**
@@ -159,10 +160,8 @@ const App = (function() {
             currentCommentary = data.commentary;
             currentPolicyId = policyId;
 
-            // Update title
-            if (elements.policyTitle) {
-                elements.policyTitle.textContent = currentPolicy.title;
-            }
+            // Render detail header
+            renderDetailHeader();
 
             // Render UI
             renderTableOfContents();
@@ -177,36 +176,41 @@ const App = (function() {
     }
 
     /**
+     * Render the detail header with policy title and metadata
+     */
+    function renderDetailHeader() {
+        if (!elements.detailHeader || !currentPolicy) return;
+
+        elements.detailHeader.innerHTML = `
+            <h2 class="detail-title">${escapeHtml(currentPolicy.title)}</h2>
+            <div class="detail-meta">
+                <span class="citation">${escapeHtml(currentPolicy.citation)}</span>
+                <span class="effective-date">Effective: ${formatDate(currentPolicy.effectiveDate)}</span>
+                <a href="${currentPolicy.sourceUrl}" target="_blank" class="source-link">Official Source</a>
+            </div>
+        `;
+    }
+
+    /**
      * Render the table of contents
      */
     function renderTableOfContents() {
-        if (!elements.tocContainer || !currentPolicy) return;
+        if (!elements.tocPanel || !currentPolicy) return;
 
         const tree = DataLoader.buildSectionTree(currentPolicy);
         const html = buildTocHtml(tree);
 
-        elements.tocContainer.innerHTML = `
-            <div class="toc-section">
+        elements.tocPanel.innerHTML = `
+            <div class="toc-header">
                 <h3>Contents</h3>
-                ${html}
             </div>
-            <div class="toc-section">
-                <h3>Related</h3>
-                <div class="related-summary">
-                    <div class="related-item" data-type="caselaw">
-                        <span class="icon">&#9878;</span>
-                        Case Law (${currentCaseLaw?.cases?.length || 0})
-                    </div>
-                    <div class="related-item" data-type="commentary">
-                        <span class="icon">&#128221;</span>
-                        Commentary (${currentCommentary?.items?.length || 0})
-                    </div>
-                </div>
+            <div class="toc-body">
+                ${html}
             </div>
         `;
 
         // Add click handlers
-        elements.tocContainer.querySelectorAll('.toc-link').forEach(link => {
+        elements.tocPanel.querySelectorAll('.toc-link').forEach(link => {
             link.addEventListener('click', (e) => {
                 e.preventDefault();
                 const sectionId = link.dataset.sectionId;
@@ -215,7 +219,7 @@ const App = (function() {
         });
 
         // Add toggle handlers for collapsible sections
-        elements.tocContainer.querySelectorAll('.toc-toggle').forEach(toggle => {
+        elements.tocPanel.querySelectorAll('.toc-toggle').forEach(toggle => {
             toggle.addEventListener('click', (e) => {
                 e.stopPropagation();
                 const item = toggle.closest('.toc-item');
@@ -285,24 +289,32 @@ const App = (function() {
      * Render the main content
      */
     function renderContent() {
-        if (!elements.contentContainer || !currentPolicy) return;
+        if (!elements.contentPanel || !currentPolicy) return;
 
         const tree = DataLoader.buildSectionTree(currentPolicy);
         const html = buildContentHtml(tree);
 
-        elements.contentContainer.innerHTML = `
-            <div class="policy-header">
-                <h1>${currentPolicy.title}</h1>
-                <div class="policy-meta">
-                    <span class="citation">${currentPolicy.citation}</span>
-                    <span class="effective-date">Effective: ${formatDate(currentPolicy.effectiveDate)}</span>
-                    <a href="${currentPolicy.sourceUrl}" target="_blank" class="source-link">Official Source</a>
-                </div>
-            </div>
+        elements.contentPanel.innerHTML = `
             <div class="policy-content">
                 ${html}
             </div>
         `;
+
+        // Add click handlers for inline case law links
+        elements.contentPanel.querySelectorAll('.inline-case-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                showCaseDetail(link.dataset.caseId);
+            });
+        });
+
+        // Add click handlers for inline commentary links
+        elements.contentPanel.querySelectorAll('.inline-commentary-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                showCommentaryDetail(link.dataset.commentaryId);
+            });
+        });
 
         // Render annotations for each section
         renderAllAnnotations();
@@ -399,7 +411,7 @@ const App = (function() {
      * Render the related panel (case law + commentary)
      */
     function renderRelatedPanel() {
-        if (!elements.relatedPanel) return;
+        if (!elements.relatedContent) return;
 
         const stanceFilter = elements.stanceFilter?.value || 'all';
         const authorTypeFilter = elements.authorTypeFilter?.value || 'all';
@@ -413,7 +425,7 @@ const App = (function() {
             filteredCommentary = filteredCommentary.filter(c => c.authorType === authorTypeFilter);
         }
 
-        elements.relatedPanel.innerHTML = `
+        elements.relatedContent.innerHTML = `
             <div class="panel-section">
                 <h3>&#9878; Case Law</h3>
                 <div class="case-list">
@@ -458,7 +470,7 @@ const App = (function() {
         }
 
         // Add click handlers for cases
-        elements.relatedPanel.querySelectorAll('.case-card').forEach(card => {
+        elements.relatedContent.querySelectorAll('.case-card').forEach(card => {
             card.addEventListener('click', () => {
                 const caseId = card.dataset.caseId;
                 showCaseDetail(caseId);
@@ -466,7 +478,7 @@ const App = (function() {
         });
 
         // Add click handlers for commentary
-        elements.relatedPanel.querySelectorAll('.commentary-card').forEach(card => {
+        elements.relatedContent.querySelectorAll('.commentary-card').forEach(card => {
             card.addEventListener('click', () => {
                 const commentaryId = card.dataset.commentaryId;
                 showCommentaryDetail(commentaryId);
@@ -620,38 +632,33 @@ const App = (function() {
      * @param {string} content - Modal content HTML
      */
     function showModal(content) {
-        if (!elements.annotationModal) {
-            elements.annotationModal = document.createElement('div');
-            elements.annotationModal.id = 'annotation-modal';
-            elements.annotationModal.className = 'modal';
-            document.body.appendChild(elements.annotationModal);
-        }
+        if (!elements.modal) return;
 
-        elements.annotationModal.innerHTML = `<div class="modal-content">${content}</div>`;
-        elements.annotationModal.classList.add('active');
+        elements.modal.innerHTML = `<div class="modal-content">${content}</div>`;
+        elements.modal.classList.add('active');
 
         // Add close handler
-        const closeBtn = elements.annotationModal.querySelector('.modal-close');
+        const closeBtn = elements.modal.querySelector('.modal-close');
         if (closeBtn) {
-            closeBtn.addEventListener('click', closeAnnotationModal);
+            closeBtn.addEventListener('click', closeModal);
         }
 
         // Add section link handlers
-        elements.annotationModal.querySelectorAll('.section-link').forEach(link => {
+        elements.modal.querySelectorAll('.section-link').forEach(link => {
             link.addEventListener('click', (e) => {
                 e.preventDefault();
-                closeAnnotationModal();
+                closeModal();
                 scrollToSection(link.dataset.sectionId);
             });
         });
     }
 
     /**
-     * Close annotation modal
+     * Close modal
      */
-    function closeAnnotationModal() {
-        if (elements.annotationModal) {
-            elements.annotationModal.classList.remove('active');
+    function closeModal() {
+        if (elements.modal) {
+            elements.modal.classList.remove('active');
         }
     }
 
@@ -760,12 +767,12 @@ const App = (function() {
         `);
 
         // Tag toggle handlers
-        elements.annotationModal.querySelectorAll('.tag-btn').forEach(btn => {
+        elements.modal.querySelectorAll('.tag-btn').forEach(btn => {
             btn.addEventListener('click', () => btn.classList.toggle('active'));
         });
 
         // Cancel handler
-        document.getElementById('cancel-annotation').addEventListener('click', closeAnnotationModal);
+        document.getElementById('cancel-annotation').addEventListener('click', closeModal);
 
         // Save handler
         document.getElementById('save-annotation').addEventListener('click', () => {
@@ -775,7 +782,7 @@ const App = (function() {
                 return;
             }
 
-            const selectedTags = Array.from(elements.annotationModal.querySelectorAll('.tag-btn.active'))
+            const selectedTags = Array.from(elements.modal.querySelectorAll('.tag-btn.active'))
                 .map(btn => btn.dataset.tag);
 
             if (isEdit) {
@@ -793,7 +800,7 @@ const App = (function() {
                 });
             }
 
-            closeAnnotationModal();
+            closeModal();
             renderAnnotationsForSection(sectionId);
         });
 
@@ -802,7 +809,7 @@ const App = (function() {
             document.getElementById('delete-annotation').addEventListener('click', () => {
                 if (confirm('Delete this annotation?')) {
                     Annotations.deleteAnnotation(currentPolicy.id, existingAnnotation.id);
-                    closeAnnotationModal();
+                    closeModal();
                     renderAnnotationsForSection(sectionId);
                 }
             });
@@ -943,8 +950,8 @@ const App = (function() {
      */
     function showError(message) {
         hideLoading();
-        if (elements.contentContainer) {
-            elements.contentContainer.innerHTML = `
+        if (elements.contentPanel) {
+            elements.contentPanel.innerHTML = `
                 <div class="error-message">
                     <h2>Error</h2>
                     <p>${escapeHtml(message)}</p>
@@ -999,7 +1006,7 @@ const App = (function() {
     return {
         init,
         loadPolicyData,
-        switchPolicy,
+        selectPolicy,
         scrollToSection,
         getAvailablePolicies: () => POLICIES
     };

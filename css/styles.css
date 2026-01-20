@@ -532,6 +532,117 @@ body {
     line-height: 1.4;
 }
 
+/* Case and Commentary specific styles */
+.case-name,
+.commentary-title {
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-text);
+}
+
+.case-meta,
+.commentary-meta {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-xs);
+    display: flex;
+    gap: var(--spacing-sm);
+    align-items: center;
+}
+
+.case-relevance,
+.commentary-excerpt {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    line-height: 1.4;
+}
+
+.detail-title {
+    margin: 0 0 var(--spacing-sm) 0;
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+}
+
+.toc-header {
+    padding-bottom: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.toc-header h3 {
+    margin: 0;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.toc-body {
+    overflow-y: auto;
+}
+
+/* Panel section styles for related content */
+.panel-section {
+    margin-bottom: var(--spacing-lg);
+}
+
+.panel-section h3 {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    margin: 0 0 var(--spacing-sm) 0;
+}
+
+.filters {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+}
+
+.filters select {
+    flex: 1;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-xs);
+    background: var(--color-bg-white);
+}
+
+.empty-message {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+    font-style: italic;
+}
+
+/* Inline related links */
+.inline-related {
+    margin-top: var(--spacing-sm);
+    padding: var(--spacing-sm);
+    background: var(--color-bg);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-sm);
+}
+
+.inline-related-group {
+    margin: var(--spacing-xs) 0;
+}
+
+.inline-related-label {
+    color: var(--color-text-muted);
+    margin-right: var(--spacing-xs);
+}
+
+.inline-case-link,
+.inline-commentary-link {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.inline-case-link:hover,
+.inline-commentary-link:hover {
+    text-decoration: underline;
+}
+
 /* Stance badges */
 .stance {
     display: inline-block;
