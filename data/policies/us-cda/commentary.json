@@ -1,0 +1,113 @@
+{
+  "policyId": "us-cda-1996",
+  "items": [
+    {
+      "id": "comm-eff-section230",
+      "title": "Section 230 of the Communications Decency Act",
+      "author": "Electronic Frontier Foundation",
+      "authorType": "advocacy",
+      "date": "2023-06-15",
+      "sourceUrl": "https://www.eff.org/issues/cda230",
+      "stance": "supportive",
+      "excerpt": "Section 230 is one of the most valuable tools for protecting freedom of expression and innovation on the Internet. It protects online platforms from being held legally responsible for what their users post, allowing for the diverse ecosystem of websites, social media, and online communities we have today.",
+      "linkedSections": ["section-230-c-1", "section-230-c-2", "section-230-b-2"],
+      "tags": ["free-speech", "platform-immunity", "innovation"]
+    },
+    {
+      "id": "comm-kosseff-book",
+      "title": "The Twenty-Six Words That Created the Internet",
+      "author": "Jeff Kosseff (Naval Academy)",
+      "authorType": "academic",
+      "date": "2019-04-15",
+      "sourceUrl": "https://www.cornellpress.cornell.edu/book/9781501714412/the-twenty-six-words-that-created-the-internet/",
+      "stance": "neutral",
+      "excerpt": "Section 230(c)(1)'s twenty-six words—'No provider or user of an interactive computer service shall be treated as the publisher or speaker of any information provided by another information content provider'—have shaped the modern internet more than any other law.",
+      "linkedSections": ["section-230-c-1"],
+      "tags": ["history", "legal-analysis", "internet-law"]
+    },
+    {
+      "id": "comm-heritage-reform",
+      "title": "Section 230: Mend It, Don't End It",
+      "author": "Heritage Foundation",
+      "authorType": "advocacy",
+      "date": "2021-03-22",
+      "sourceUrl": "https://www.heritage.org/technology/report/section-230-mend-it-dont-end-it",
+      "stance": "critical",
+      "excerpt": "While Section 230 has enabled the growth of the internet economy, it has been stretched far beyond its original purpose. Courts have interpreted the immunity so broadly that platforms face virtually no accountability for harmful content moderation decisions.",
+      "linkedSections": ["section-230-c-1", "section-230-c-2-A", "section-230-b-4"],
+      "tags": ["reform", "content-moderation", "accountability"]
+    },
+    {
+      "id": "comm-wyden-defense",
+      "title": "Floor Remarks on Section 230",
+      "author": "Sen. Ron Wyden",
+      "authorType": "government",
+      "date": "2020-06-18",
+      "sourceUrl": "https://www.wyden.senate.gov/",
+      "stance": "supportive",
+      "excerpt": "I wrote Section 230 with Rep. Chris Cox to accomplish two goals: give platforms legal protection so they could moderate content without being treated as publishers, and ensure small startups could compete with giants. Both goals remain vital today.",
+      "linkedSections": ["section-230", "section-230-c-1", "section-230-c-2"],
+      "tags": ["legislative-intent", "history", "original-purpose"]
+    },
+    {
+      "id": "comm-stanford-algorithms",
+      "title": "Algorithmic Amplification and Section 230",
+      "author": "Stanford Internet Observatory",
+      "authorType": "academic",
+      "date": "2022-09-10",
+      "sourceUrl": "https://cyber.fsi.stanford.edu/io",
+      "stance": "mixed",
+      "excerpt": "The question of whether algorithmic recommendations should receive Section 230 protection represents a fundamental tension between the law's original context—passive hosting—and modern platform architecture where algorithms actively shape user experience and amplify certain content.",
+      "linkedSections": ["section-230-c-1", "section-230-f-2", "section-230-f-4"],
+      "tags": ["algorithms", "amplification", "modern-platforms"]
+    },
+    {
+      "id": "comm-meta-perspective",
+      "title": "Our Commitment to Expression and Safety",
+      "author": "Meta",
+      "authorType": "industry",
+      "date": "2023-01-20",
+      "sourceUrl": "https://about.meta.com/",
+      "stance": "supportive",
+      "excerpt": "Section 230 enables us to take down harmful content without fear of being sued for those decisions, while also protecting the billions of posts our users share each day. Without this framework, platforms would face impossible choices between censoring everything or allowing everything.",
+      "linkedSections": ["section-230-c-2-A", "section-230-c-1"],
+      "tags": ["content-moderation", "platform-operations", "scale"]
+    },
+    {
+      "id": "comm-brookings-reform",
+      "title": "How to Fix Section 230",
+      "author": "Brookings Institution",
+      "authorType": "academic",
+      "date": "2021-11-15",
+      "sourceUrl": "https://www.brookings.edu/articles/how-to-fix-section-230/",
+      "stance": "mixed",
+      "excerpt": "Section 230 reform should focus on creating incentives for platforms to adopt reasonable content moderation practices without imposing strict liability that would chill speech. A 'reasonable care' standard could balance innovation with accountability.",
+      "linkedSections": ["section-230-c-1", "section-230-c-2", "section-230-e"],
+      "tags": ["reform", "reasonable-care", "policy-proposals"]
+    },
+    {
+      "id": "comm-nyt-analysis",
+      "title": "The Obscure Law That Built the Internet",
+      "author": "New York Times",
+      "authorType": "journalism",
+      "date": "2021-06-09",
+      "sourceUrl": "https://www.nytimes.com/",
+      "stance": "neutral",
+      "excerpt": "For 25 years, Section 230 remained obscure outside legal circles. Now it's become a political lightning rod, attacked by both left and right—though for opposite reasons. Liberals say it enables hate speech and misinformation; conservatives say it enables censorship.",
+      "linkedSections": ["section-230", "section-230-c-1", "section-230-c-2-A"],
+      "tags": ["politics", "history", "public-debate"]
+    },
+    {
+      "id": "comm-fosta-sesta-impact",
+      "title": "FOSTA-SESTA: A Year Later",
+      "author": "Woodhull Freedom Foundation",
+      "authorType": "advocacy",
+      "date": "2019-04-11",
+      "sourceUrl": "https://www.woodhullfoundation.org/",
+      "stance": "critical",
+      "excerpt": "The 2018 FOSTA-SESTA amendments to Section 230 demonstrate the dangers of carving out exceptions. Rather than reducing trafficking, the law pushed sex workers into more dangerous situations while causing platforms to over-censor legitimate speech.",
+      "linkedSections": ["section-230-e-5", "section-230-c-2-A"],
+      "tags": ["FOSTA-SESTA", "unintended-consequences", "sex-trafficking"]
+    }
+  ]
+}

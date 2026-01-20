@@ -1,0 +1,251 @@
+{
+  "id": "us-cda-1996",
+  "title": "Communications Decency Act of 1996",
+  "jurisdiction": "US",
+  "type": "statute",
+  "citation": "47 U.S.C. § 230 (Title V of Telecommunications Act of 1996)",
+  "effectiveDate": "1996-02-08",
+  "sourceUrl": "https://www.law.cornell.edu/uscode/text/47/230",
+  "sections": [
+    {
+      "id": "section-230",
+      "type": "section",
+      "number": "230",
+      "title": "Protection for private blocking and screening of offensive material",
+      "content": null,
+      "parentId": null
+    },
+    {
+      "id": "section-230-a",
+      "type": "subsection",
+      "number": "(a)",
+      "title": "Findings",
+      "content": "The Congress finds the following:",
+      "parentId": "section-230"
+    },
+    {
+      "id": "section-230-a-1",
+      "type": "paragraph",
+      "number": "(1)",
+      "title": null,
+      "content": "The rapidly developing array of Internet and other interactive computer services available to individual Americans represent an extraordinary advance in the availability of educational and informational resources to our citizens.",
+      "parentId": "section-230-a"
+    },
+    {
+      "id": "section-230-a-2",
+      "type": "paragraph",
+      "number": "(2)",
+      "title": null,
+      "content": "These services offer users a great degree of control over the information that they receive, as well as the potential for even greater control in the future as combatting technology develops.",
+      "parentId": "section-230-a"
+    },
+    {
+      "id": "section-230-a-3",
+      "type": "paragraph",
+      "number": "(3)",
+      "title": null,
+      "content": "The Internet and other interactive computer services offer a forum for a true diversity of political discourse, unique opportunities for cultural development, and myriad avenues for intellectual activity.",
+      "parentId": "section-230-a"
+    },
+    {
+      "id": "section-230-a-4",
+      "type": "paragraph",
+      "number": "(4)",
+      "title": null,
+      "content": "The Internet and other interactive computer services have flourished, to the benefit of all Americans, with a minimum of government regulation.",
+      "parentId": "section-230-a"
+    },
+    {
+      "id": "section-230-a-5",
+      "type": "paragraph",
+      "number": "(5)",
+      "title": null,
+      "content": "Increasingly Americans are relying on interactive media for a variety of political, educational, cultural, and entertainment services.",
+      "parentId": "section-230-a"
+    },
+    {
+      "id": "section-230-b",
+      "type": "subsection",
+      "number": "(b)",
+      "title": "Policy",
+      "content": "It is the policy of the United States—",
+      "parentId": "section-230"
+    },
+    {
+      "id": "section-230-b-1",
+      "type": "paragraph",
+      "number": "(1)",
+      "title": null,
+      "content": "to promote the continued development of the Internet and other interactive computer services and other interactive media;",
+      "parentId": "section-230-b"
+    },
+    {
+      "id": "section-230-b-2",
+      "type": "paragraph",
+      "number": "(2)",
+      "title": null,
+      "content": "to preserve the vibrant and competitive free market that presently exists for the Internet and other interactive computer services, unfettered by Federal or State regulation;",
+      "parentId": "section-230-b"
+    },
+    {
+      "id": "section-230-b-3",
+      "type": "paragraph",
+      "number": "(3)",
+      "title": null,
+      "content": "to encourage the development of technologies which maximize user control over what information is received by individuals, families, and schools who use the Internet and other interactive computer services;",
+      "parentId": "section-230-b"
+    },
+    {
+      "id": "section-230-b-4",
+      "type": "paragraph",
+      "number": "(4)",
+      "title": null,
+      "content": "to remove disincentives for the development and utilization of blocking and filtering technologies that empower parents to restrict their children's access to objectionable or inappropriate online material; and",
+      "parentId": "section-230-b"
+    },
+    {
+      "id": "section-230-b-5",
+      "type": "paragraph",
+      "number": "(5)",
+      "title": null,
+      "content": "to ensure vigorous enforcement of Federal criminal laws to deter and punish trafficking in obscenity, stalking, and harassment by means of computer.",
+      "parentId": "section-230-b"
+    },
+    {
+      "id": "section-230-c",
+      "type": "subsection",
+      "number": "(c)",
+      "title": "Protection for 'Good Samaritan' blocking and screening of offensive material",
+      "content": null,
+      "parentId": "section-230"
+    },
+    {
+      "id": "section-230-c-1",
+      "type": "paragraph",
+      "number": "(1)",
+      "title": "Treatment of publisher or speaker",
+      "content": "No provider or user of an interactive computer service shall be treated as the publisher or speaker of any information provided by another information content provider.",
+      "parentId": "section-230-c"
+    },
+    {
+      "id": "section-230-c-2",
+      "type": "paragraph",
+      "number": "(2)",
+      "title": "Civil liability",
+      "content": "No provider or user of an interactive computer service shall be held liable on account of—",
+      "parentId": "section-230-c"
+    },
+    {
+      "id": "section-230-c-2-A",
+      "type": "subparagraph",
+      "number": "(A)",
+      "title": null,
+      "content": "any action voluntarily taken in good faith to restrict access to or availability of material that the provider or user considers to be obscene, lewd, lascivious, filthy, excessively violent, harassing, or otherwise objectionable, whether or not such material is constitutionally protected; or",
+      "parentId": "section-230-c-2"
+    },
+    {
+      "id": "section-230-c-2-B",
+      "type": "subparagraph",
+      "number": "(B)",
+      "title": null,
+      "content": "any action taken to enable or make available to information content providers or others the technical means to restrict access to material described in paragraph (1).",
+      "parentId": "section-230-c-2"
+    },
+    {
+      "id": "section-230-d",
+      "type": "subsection",
+      "number": "(d)",
+      "title": "Obligations of interactive computer service",
+      "content": "A provider of interactive computer service shall, at the time of entering an agreement with a customer for the provision of interactive computer service and in a manner deemed appropriate by the provider, notify such customer that parental control protections (such as computer hardware, software, or filtering services) are commercially available that may assist the customer in limiting access to material that is harmful to minors. Such notice shall identify, or provide the customer with access to information identifying, current providers of such protections.",
+      "parentId": "section-230"
+    },
+    {
+      "id": "section-230-e",
+      "type": "subsection",
+      "number": "(e)",
+      "title": "Effect on other laws",
+      "content": null,
+      "parentId": "section-230"
+    },
+    {
+      "id": "section-230-e-1",
+      "type": "paragraph",
+      "number": "(1)",
+      "title": "No effect on criminal law",
+      "content": "Nothing in this section shall be construed to impair the enforcement of section 223 or 231 of this title, chapter 71 (relating to obscenity) or 110 (relating to sexual exploitation of children) of title 18, or any other Federal criminal statute.",
+      "parentId": "section-230-e"
+    },
+    {
+      "id": "section-230-e-2",
+      "type": "paragraph",
+      "number": "(2)",
+      "title": "No effect on intellectual property law",
+      "content": "Nothing in this section shall be construed to limit or expand any law pertaining to intellectual property.",
+      "parentId": "section-230-e"
+    },
+    {
+      "id": "section-230-e-3",
+      "type": "paragraph",
+      "number": "(3)",
+      "title": "State law",
+      "content": "Nothing in this section shall be construed to prevent any State from enforcing any State law that is consistent with this section. No cause of action may be brought and no liability may be imposed under any State or local law that is inconsistent with this section.",
+      "parentId": "section-230-e"
+    },
+    {
+      "id": "section-230-e-4",
+      "type": "paragraph",
+      "number": "(4)",
+      "title": "No effect on communications privacy law",
+      "content": "Nothing in this section shall be construed to limit the application of the Electronic Communications Privacy Act of 1986 or any of the amendments made by such Act, or any similar State law.",
+      "parentId": "section-230-e"
+    },
+    {
+      "id": "section-230-e-5",
+      "type": "paragraph",
+      "number": "(5)",
+      "title": "No effect on sex trafficking law",
+      "content": "Nothing in this section (other than subsection (c)(2)(A)) shall be construed to impair or limit— (A) any claim in a civil action brought under section 1595 of title 18, if the conduct underlying the claim constitutes a violation of section 1591 of that title; (B) any charge in a criminal prosecution brought under State law if the conduct underlying the charge would constitute a violation of section 1591 of title 18; or (C) any charge in a criminal prosecution brought under State law if the conduct underlying the charge would constitute a violation of section 2421A of title 18, and promotion or facilitation of prostitution is illegal in the jurisdiction where the defendant's promotion or facilitation of prostitution was targeted.",
+      "parentId": "section-230-e"
+    },
+    {
+      "id": "section-230-f",
+      "type": "subsection",
+      "number": "(f)",
+      "title": "Definitions",
+      "content": "As used in this section:",
+      "parentId": "section-230"
+    },
+    {
+      "id": "section-230-f-1",
+      "type": "paragraph",
+      "number": "(1)",
+      "title": "Internet",
+      "content": "The term 'Internet' means the international computer network of both Federal and non-Federal interoperable packet switched data networks.",
+      "parentId": "section-230-f"
+    },
+    {
+      "id": "section-230-f-2",
+      "type": "paragraph",
+      "number": "(2)",
+      "title": "Interactive computer service",
+      "content": "The term 'interactive computer service' means any information service, system, or access software provider that provides or enables computer access by multiple users to a computer server, including specifically a service or system that provides access to the Internet and such systems operated or services offered by libraries or educational institutions.",
+      "parentId": "section-230-f"
+    },
+    {
+      "id": "section-230-f-3",
+      "type": "paragraph",
+      "number": "(3)",
+      "title": "Information content provider",
+      "content": "The term 'information content provider' means any person or entity that is responsible, in whole or in part, for the creation or development of information provided through the Internet or any other interactive computer service.",
+      "parentId": "section-230-f"
+    },
+    {
+      "id": "section-230-f-4",
+      "type": "paragraph",
+      "number": "(4)",
+      "title": "Access software provider",
+      "content": "The term 'access software provider' means a provider of software (including client or server software), or enabling tools that do any one or more of the following: (A) filter, screen, allow, or disallow content; (B) pick, choose, analyze, or digest content; or (C) transmit, receive, display, forward, cache, search, subset, organize, reorganize, or translate content.",
+      "parentId": "section-230-f"
+    }
+  ]
+}

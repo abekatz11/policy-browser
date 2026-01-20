@@ -1,0 +1,41 @@
+{
+  "policyId": "eu-dma-2022",
+  "cases": [
+    {
+      "id": "case-t-604-18",
+      "name": "Google v Commission (Google Shopping)",
+      "court": "General Court of the European Union",
+      "date": "2021-11-10",
+      "citation": "Case T-604/18",
+      "summary": "The General Court upheld the Commission's finding that Google abused its dominant position by systematically giving prominent placement to its own comparison shopping service while demoting rival comparison shopping services in its search results. This self-preferencing conduct was found to breach EU competition law.",
+      "outcome": "Commission decision upheld; EUR 2.42 billion fine confirmed",
+      "sourceUrl": "https://curia.europa.eu/juris/document/document.jsf?docid=248844",
+      "linkedSections": ["article-6", "article-6-para-5"],
+      "relevance": "Key precedent for self-preferencing prohibition now codified in Article 6(5) DMA"
+    },
+    {
+      "id": "case-t-286-09",
+      "name": "Intel v Commission",
+      "court": "Court of Justice of the European Union",
+      "date": "2017-09-06",
+      "citation": "Case C-413/14 P",
+      "summary": "The CJEU set aside the General Court's judgment and clarified the legal standard for assessing loyalty rebates under Article 102 TFEU, requiring analysis of all relevant circumstances including the capability of rebates to foreclose as efficient competitors.",
+      "outcome": "Case remanded to General Court for reassessment",
+      "sourceUrl": "https://curia.europa.eu/juris/document/document.jsf?docid=194082",
+      "linkedSections": ["article-5", "chapter-3"],
+      "relevance": "Informed approach to gatekeeper obligations and effects-based analysis"
+    },
+    {
+      "id": "case-c-252-21",
+      "name": "Meta Platforms (Facebook) v Bundeskartellamt",
+      "court": "Court of Justice of the European Union",
+      "date": "2023-07-04",
+      "citation": "Case C-252/21",
+      "summary": "The CJEU ruled that a competition authority can find that data processing by a dominant platform operator constitutes an abuse of dominance under Article 102 TFEU, and can order the cessation of such processing. The Court confirmed that GDPR compliance is relevant to the competitive assessment.",
+      "outcome": "Bundeskartellamt decision approach confirmed",
+      "sourceUrl": "https://curia.europa.eu/juris/document/document.jsf?docid=275125",
+      "linkedSections": ["article-5-para-2", "article-5-para-2-point-a", "article-5-para-2-point-b"],
+      "relevance": "Directly relevant to DMA Article 5 data combination prohibitions"
+    }
+  ]
+}

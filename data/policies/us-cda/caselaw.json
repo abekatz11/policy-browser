@@ -1,0 +1,77 @@
+{
+  "policyId": "us-cda-1996",
+  "cases": [
+    {
+      "id": "reno-v-aclu-1997",
+      "name": "Reno v. American Civil Liberties Union",
+      "court": "Supreme Court of the United States",
+      "date": "1997-06-26",
+      "citation": "521 U.S. 844 (1997)",
+      "summary": "The Supreme Court struck down the anti-indecency provisions of the Communications Decency Act as unconstitutional violations of the First Amendment. The Court found the provisions were overly broad and vague, chilling protected speech. However, Section 230's immunity provisions were not challenged and remained intact.",
+      "outcome": "CDA anti-indecency provisions struck down; Section 230 preserved",
+      "sourceUrl": "https://supreme.justia.com/cases/federal/us/521/844/",
+      "linkedSections": ["section-230", "section-230-a-3", "section-230-b-2"],
+      "relevance": "Foundational case establishing Internet speech protections; preserved Section 230"
+    },
+    {
+      "id": "zeran-v-aol-1997",
+      "name": "Zeran v. America Online, Inc.",
+      "court": "U.S. Court of Appeals, Fourth Circuit",
+      "date": "1997-11-12",
+      "citation": "129 F.3d 327 (4th Cir. 1997)",
+      "summary": "First appellate interpretation of Section 230. AOL was sued for defamatory posts by users. The court held that Section 230 provides broad immunity to interactive computer services for third-party content, even when the service has notice of the defamatory content and fails to remove it.",
+      "outcome": "AOL immune from liability; broad reading of Section 230",
+      "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/F3/129/327/571974/",
+      "linkedSections": ["section-230-c-1", "section-230-f-2", "section-230-f-3"],
+      "relevance": "Established broad interpretation of Section 230 immunity that courts followed for decades"
+    },
+    {
+      "id": "fair-housing-v-roommates-2008",
+      "name": "Fair Housing Council v. Roommates.com, LLC",
+      "court": "U.S. Court of Appeals, Ninth Circuit",
+      "date": "2008-04-03",
+      "citation": "521 F.3d 1157 (9th Cir. 2008)",
+      "summary": "The Ninth Circuit held that Roommates.com was not immune under Section 230 because it required users to answer discriminatory questions and used those answers to match roommates. By creating the questions, the website became an 'information content provider' itself, not merely a passive host.",
+      "outcome": "Section 230 immunity denied; website was content provider",
+      "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/F3/521/1157/576283/",
+      "linkedSections": ["section-230-c-1", "section-230-f-3"],
+      "relevance": "Key limitation: platforms lose immunity when they materially contribute to content"
+    },
+    {
+      "id": "gonzalez-v-google-2023",
+      "name": "Gonzalez v. Google LLC",
+      "court": "Supreme Court of the United States",
+      "date": "2023-05-18",
+      "citation": "598 U.S. 617 (2023)",
+      "summary": "Family of ISIS attack victim sued Google, arguing YouTube's recommendation algorithms promoted terrorist content. The Supreme Court declined to resolve the Section 230 question, instead ruling against plaintiffs on other grounds. The case highlighted ongoing debate about whether algorithmic recommendations should receive Section 230 protection.",
+      "outcome": "Dismissed on other grounds; Section 230 scope left unresolved",
+      "sourceUrl": "https://supreme.justia.com/cases/federal/us/598/617/",
+      "linkedSections": ["section-230-c-1", "section-230-c-2", "section-230-e-1"],
+      "relevance": "Modern challenge to Section 230; algorithmic amplification question left open"
+    },
+    {
+      "id": "twitter-v-taamneh-2023",
+      "name": "Twitter, Inc. v. Taamneh",
+      "court": "Supreme Court of the United States",
+      "date": "2023-05-18",
+      "citation": "598 U.S. 471 (2023)",
+      "summary": "Companion case to Gonzalez. Plaintiffs alleged social media companies aided terrorism by allowing ISIS to use their platforms. The Court unanimously held that plaintiffs failed to state a claim under the Anti-Terrorism Act, finding that generic platform services don't constitute 'aiding and abetting' terrorism.",
+      "outcome": "Plaintiffs' claims rejected; platforms not liable for user terrorism",
+      "sourceUrl": "https://supreme.justia.com/cases/federal/us/598/471/",
+      "linkedSections": ["section-230-c-1", "section-230-e-1"],
+      "relevance": "Addressed platform liability for harmful content without reaching Section 230"
+    },
+    {
+      "id": "force-v-facebook-2019",
+      "name": "Force v. Facebook, Inc.",
+      "court": "U.S. Court of Appeals, Second Circuit",
+      "date": "2019-07-31",
+      "citation": "934 F.3d 53 (2d Cir. 2019)",
+      "summary": "Victims of Hamas attacks sued Facebook, arguing its algorithms connected terrorists. The Second Circuit held that Section 230 immunized Facebook from liability, finding that even algorithmic content recommendations are protected as 'traditional editorial functions.'",
+      "outcome": "Facebook immune; algorithms protected under Section 230",
+      "sourceUrl": "https://law.justia.com/cases/federal/appellate-courts/ca2/18-397/18-397-2019-07-31.html",
+      "linkedSections": ["section-230-c-1", "section-230-c-2"],
+      "relevance": "Pre-Gonzalez ruling that algorithms receive Section 230 protection"
+    }
+  ]
+}

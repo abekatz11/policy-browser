@@ -1,0 +1,387 @@
+{
+  "id": "eu-dma-2022",
+  "title": "Digital Markets Act",
+  "jurisdiction": "EU",
+  "type": "regulation",
+  "citation": "Regulation (EU) 2022/1925",
+  "effectiveDate": "2022-11-01",
+  "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R1925",
+  "sections": [
+    {
+      "id": "recital-1",
+      "type": "recital",
+      "number": "1",
+      "title": null,
+      "content": "Digital services in general and online platforms in particular play an increasingly important role in the economy, in particular in the internal market, by providing new business opportunities in the Union and facilitating cross-border trading.",
+      "parentId": null
+    },
+    {
+      "id": "recital-2",
+      "type": "recital",
+      "number": "2",
+      "title": null,
+      "content": "Core platform services feature a number of characteristics that can be exploited by the undertakings providing them. Such characteristics of core platform services include, among others, extreme economies of scale and scope, which often result from the near zero marginal costs to add business users or end users.",
+      "parentId": null
+    },
+    {
+      "id": "recital-3",
+      "type": "recital",
+      "number": "3",
+      "title": null,
+      "content": "A small number of large undertakings providing core platform services have emerged with considerable economic power. Typically, they feature an ability to connect many business users with many end users through their services which, in turn, allows them to leverage their advantages, such as their access to large amounts of data, from one area of their activity to new ones.",
+      "parentId": null
+    },
+    {
+      "id": "recital-4",
+      "type": "recital",
+      "number": "4",
+      "title": null,
+      "content": "The combination of those features of gatekeepers is likely to lead, in many cases, to serious imbalances in bargaining power and, consequently, to unfair practices and conditions for business users as well as for end users of core platform services provided by gatekeepers, to the detriment of prices, quality, fair competition, choice and innovation in the digital sector.",
+      "parentId": null
+    },
+    {
+      "id": "recital-5",
+      "type": "recital",
+      "number": "5",
+      "title": null,
+      "content": "The conduct of gatekeepers can also involve contractual or commercial conditions that are unilaterally set for the use of core platform services or ancillary services and which cannot be freely negotiated by business users, thus further facilitating and perpetuating the market power of gatekeepers.",
+      "parentId": null
+    },
+    {
+      "id": "chapter-1",
+      "type": "chapter",
+      "number": "I",
+      "title": "Subject Matter, Scope and Definitions",
+      "content": null,
+      "parentId": null
+    },
+    {
+      "id": "article-1",
+      "type": "article",
+      "number": "1",
+      "title": "Subject matter and scope",
+      "content": null,
+      "parentId": "chapter-1"
+    },
+    {
+      "id": "article-1-para-1",
+      "type": "paragraph",
+      "number": "1",
+      "title": null,
+      "content": "The purpose of this Regulation is to contribute to the proper functioning of the internal market by laying down harmonised rules ensuring for all businesses, contestable and fair markets in the digital sector across the Union where gatekeepers are present, to the benefit of business users and end users.",
+      "parentId": "article-1"
+    },
+    {
+      "id": "article-1-para-2",
+      "type": "paragraph",
+      "number": "2",
+      "title": null,
+      "content": "This Regulation shall apply to core platform services provided or offered by gatekeepers to business users established in the Union or end users established or located in the Union, irrespective of the place of establishment or residence of the gatekeepers and irrespective of the law otherwise applicable to the provision of service.",
+      "parentId": "article-1"
+    },
+    {
+      "id": "article-1-para-3",
+      "type": "paragraph",
+      "number": "3",
+      "title": null,
+      "content": "This Regulation shall not apply to markets related to electronic communications networks as defined in Article 2, point (1), of Directive (EU) 2018/1972 or to electronic communications services as defined in Article 2, point (4), of that Directive, other than those related to interpersonal communications services as defined in Article 2, point (5), of that Directive.",
+      "parentId": "article-1"
+    },
+    {
+      "id": "article-1-para-4",
+      "type": "paragraph",
+      "number": "4",
+      "title": null,
+      "content": "As regards any issue arising from the application and enforcement of this Regulation that requires cooperation with national competent authorities entrusted with applying and enforcing the rules implementing Directive (EU) 2018/1972 or otherwise entrusted with applying and enforcing national rules transposing that Directive, the Commission shall duly consult and cooperate with those authorities.",
+      "parentId": "article-1"
+    },
+    {
+      "id": "article-2",
+      "type": "article",
+      "number": "2",
+      "title": "Definitions",
+      "content": null,
+      "parentId": "chapter-1"
+    },
+    {
+      "id": "article-2-para-1",
+      "type": "paragraph",
+      "number": "1",
+      "title": null,
+      "content": "For the purposes of this Regulation, the following definitions apply:",
+      "parentId": "article-2"
+    },
+    {
+      "id": "article-2-point-1",
+      "type": "point",
+      "number": "1",
+      "title": null,
+      "content": "'gatekeeper' means an undertaking providing core platform services, designated pursuant to Article 3;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-2",
+      "type": "point",
+      "number": "2",
+      "title": null,
+      "content": "'core platform service' means any of the following services: (a) online intermediation services; (b) online search engines; (c) online social networking services; (d) video-sharing platform services; (e) number-independent interpersonal communications services; (f) operating systems; (g) web browsers; (h) virtual assistants; (i) cloud computing services; (j) online advertising services, including any advertising networks, advertising exchanges and any other advertising intermediation services, provided by an undertaking that provides any of the core platform services listed in points (a) to (i);",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-3",
+      "type": "point",
+      "number": "3",
+      "title": null,
+      "content": "'online intermediation services' means services as defined in Article 2, point (2), of Regulation (EU) 2019/1150;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-4",
+      "type": "point",
+      "number": "4",
+      "title": null,
+      "content": "'online search engine' means a service as defined in Article 2, point (5), of Regulation (EU) 2019/1150;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-5",
+      "type": "point",
+      "number": "5",
+      "title": null,
+      "content": "'online social networking service' means a platform that enables end users to connect and communicate with each other, share content and discover other users and content across multiple devices and, in particular, via chats, posts, videos and recommendations;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-6",
+      "type": "point",
+      "number": "6",
+      "title": null,
+      "content": "'video-sharing platform service' means a service as defined in Article 1, paragraph 1, point (aa), of Directive 2010/13/EU;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-7",
+      "type": "point",
+      "number": "7",
+      "title": null,
+      "content": "'number-independent interpersonal communications service' means a service as defined in Article 2, point (7), of Directive (EU) 2018/1972;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-8",
+      "type": "point",
+      "number": "8",
+      "title": null,
+      "content": "'operating system' means a system software that controls the basic functions of the hardware or software and enables software applications to run on it;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-9",
+      "type": "point",
+      "number": "9",
+      "title": null,
+      "content": "'web browser' means a software application that enables end users to access and interact with web content hosted on servers that are connected to networks such as the internet, including standalone web browsers as well as web browsers integrated or embedded in software or similar;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-10",
+      "type": "point",
+      "number": "10",
+      "title": null,
+      "content": "'virtual assistant' means a software that can process demands, tasks or questions, including those based on audio, written input, gestures or motions, and that, based on those demands, tasks or questions, provides access to other services or controls connected physical devices;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-11",
+      "type": "point",
+      "number": "11",
+      "title": null,
+      "content": "'cloud computing services' means services as defined in Article 4, point (19), of Directive (EU) 2016/1148;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-12",
+      "type": "point",
+      "number": "12",
+      "title": null,
+      "content": "'business user' means any natural or legal person acting in a commercial or professional capacity using core platform services for the purpose of or in the course of providing goods or services to end users;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-13",
+      "type": "point",
+      "number": "13",
+      "title": null,
+      "content": "'end user' means any natural or legal person using core platform services other than as a business user;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "article-2-point-14",
+      "type": "point",
+      "number": "14",
+      "title": null,
+      "content": "'undertaking' means an entity engaged in an economic activity, regardless of its legal status and the way in which it is financed, including all linked enterprises or connected undertakings that form a group through the direct or indirect control of an enterprise or undertaking by another;",
+      "parentId": "article-2-para-1"
+    },
+    {
+      "id": "chapter-2",
+      "type": "chapter",
+      "number": "II",
+      "title": "Gatekeepers",
+      "content": null,
+      "parentId": null
+    },
+    {
+      "id": "article-3",
+      "type": "article",
+      "number": "3",
+      "title": "Designation of gatekeepers",
+      "content": null,
+      "parentId": "chapter-2"
+    },
+    {
+      "id": "article-3-para-1",
+      "type": "paragraph",
+      "number": "1",
+      "title": null,
+      "content": "An undertaking shall be designated as a gatekeeper if: (a) it has a significant impact on the internal market; (b) it provides a core platform service which is an important gateway for business users to reach end users; and (c) it enjoys an entrenched and durable position, in its operations, or it is foreseeable that it will enjoy such a position in the near future.",
+      "parentId": "article-3"
+    },
+    {
+      "id": "article-3-para-2",
+      "type": "paragraph",
+      "number": "2",
+      "title": null,
+      "content": "An undertaking shall be presumed to satisfy the respective requirements in paragraph 1: (a) as regards paragraph 1, point (a), where the undertaking to which it belongs achieves an annual Union turnover equal to or above EUR 7,5 billion in each of the last three financial years, or where its average market capitalisation or its equivalent fair market value amounted to at least EUR 75 billion in the last financial year, and it provides the same core platform service in at least three Member States; (b) as regards paragraph 1, point (b), where the undertaking provides a core platform service that in the last financial year had at least 45 million monthly active end users established or located in the Union and at least 10 000 yearly active business users established in the Union.",
+      "parentId": "article-3"
+    },
+    {
+      "id": "chapter-3",
+      "type": "chapter",
+      "number": "III",
+      "title": "Practices by Gatekeepers that Limit Contestability or are Unfair",
+      "content": null,
+      "parentId": null
+    },
+    {
+      "id": "article-5",
+      "type": "article",
+      "number": "5",
+      "title": "Obligations for gatekeepers",
+      "content": null,
+      "parentId": "chapter-3"
+    },
+    {
+      "id": "article-5-para-1",
+      "type": "paragraph",
+      "number": "1",
+      "title": null,
+      "content": "The gatekeeper shall comply with the obligations laid down in this Article with respect to each of its core platform services listed in the designation decision pursuant to Article 3(9).",
+      "parentId": "article-5"
+    },
+    {
+      "id": "article-5-para-2",
+      "type": "paragraph",
+      "number": "2",
+      "title": null,
+      "content": "The gatekeeper shall not do any of the following:",
+      "parentId": "article-5"
+    },
+    {
+      "id": "article-5-para-2-point-a",
+      "type": "point",
+      "number": "a",
+      "title": null,
+      "content": "process, for the purpose of providing online advertising services, personal data of end users using services of third parties that make use of core platform services of the gatekeeper, unless the end user has been presented with the specific choice and has given consent within the meaning of Article 4, point (11), and Article 7 of Regulation (EU) 2016/679;",
+      "parentId": "article-5-para-2"
+    },
+    {
+      "id": "article-5-para-2-point-b",
+      "type": "point",
+      "number": "b",
+      "title": null,
+      "content": "combine personal data from the relevant core platform service with personal data from any further core platform services or from any other services provided by the gatekeeper or with personal data from third-party services, unless the end user has been presented with the specific choice and has given consent within the meaning of Article 4, point (11), and Article 7 of Regulation (EU) 2016/679;",
+      "parentId": "article-5-para-2"
+    },
+    {
+      "id": "article-5-para-2-point-c",
+      "type": "point",
+      "number": "c",
+      "title": null,
+      "content": "cross-use personal data from the relevant core platform service in other services provided separately by the gatekeeper, including other core platform services, and vice versa, unless the end user has been presented with the specific choice and has given consent within the meaning of Article 4, point (11), and Article 7 of Regulation (EU) 2016/679;",
+      "parentId": "article-5-para-2"
+    },
+    {
+      "id": "article-5-para-2-point-d",
+      "type": "point",
+      "number": "d",
+      "title": null,
+      "content": "sign in end users to other services of the gatekeeper in order to combine personal data, unless the end user has been presented with the specific choice and has given consent within the meaning of Article 4, point (11), and Article 7 of Regulation (EU) 2016/679.",
+      "parentId": "article-5-para-2"
+    },
+    {
+      "id": "article-6",
+      "type": "article",
+      "number": "6",
+      "title": "Obligations for gatekeepers susceptible of being further specified",
+      "content": null,
+      "parentId": "chapter-3"
+    },
+    {
+      "id": "article-6-para-1",
+      "type": "paragraph",
+      "number": "1",
+      "title": null,
+      "content": "The gatekeeper shall comply with the obligations laid down in this Article with respect to each of its core platform services listed in the designation decision pursuant to Article 3(9).",
+      "parentId": "article-6"
+    },
+    {
+      "id": "article-6-para-2",
+      "type": "paragraph",
+      "number": "2",
+      "title": null,
+      "content": "The gatekeeper shall not use, in competition with business users, any data that is not publicly available that is generated or provided by those business users in the context of their use of the relevant core platform services or of the services provided together with, or in support of, the relevant core platform services, including data generated or provided by the customers of those business users.",
+      "parentId": "article-6"
+    },
+    {
+      "id": "article-6-para-3",
+      "type": "paragraph",
+      "number": "3",
+      "title": null,
+      "content": "The gatekeeper shall allow and technically enable end users to easily un-install any software applications on the operating system of the gatekeeper, without prejudice to the possibility for that gatekeeper to restrict such un-installation in relation to software applications that are essential for the functioning of the operating system or of the device and which cannot technically be offered on a standalone basis by third parties.",
+      "parentId": "article-6"
+    },
+    {
+      "id": "article-6-para-4",
+      "type": "paragraph",
+      "number": "4",
+      "title": null,
+      "content": "The gatekeeper shall allow and technically enable the installation and effective use of third-party software applications or software application stores using, or interoperating with, its operating system and allow those software applications or software application stores to be accessed by means other than the relevant core platform services of that gatekeeper. The gatekeeper shall, where applicable, not prevent the downloaded third-party software applications or software application stores from prompting end users to decide whether they want to set that downloaded software application or software application store as their default. The gatekeeper shall technically enable end users who decide to set that downloaded software application or software application store as their default to carry out that change easily.",
+      "parentId": "article-6"
+    },
+    {
+      "id": "article-6-para-5",
+      "type": "paragraph",
+      "number": "5",
+      "title": null,
+      "content": "The gatekeeper shall not treat more favourably, in ranking and related indexing and crawling, services and products offered by the gatekeeper itself than similar services or products of a third party. The gatekeeper shall apply transparent, fair and non-discriminatory conditions to such ranking.",
+      "parentId": "article-6"
+    },
+    {
+      "id": "article-6-para-6",
+      "type": "paragraph",
+      "number": "6",
+      "title": null,
+      "content": "The gatekeeper shall not restrict technically or otherwise the ability of end users to switch between, and subscribe to, different software applications and services that are accessed using the core platform services of the gatekeeper, including as regards the choice of internet access services for end users.",
+      "parentId": "article-6"
+    },
+    {
+      "id": "article-6-para-7",
+      "type": "paragraph",
+      "number": "7",
+      "title": null,
+      "content": "The gatekeeper shall allow providers of services and providers of hardware, free of charge, effective interoperability with, and access for the purposes of interoperability to, the same hardware and software features accessed or controlled via the operating system or virtual assistant listed in the designation decision pursuant to Article 3(9) as are available to services or hardware provided by the gatekeeper. Furthermore, the gatekeeper shall allow business users and alternative providers of services provided together with, or in support of, core platform services, free of charge, effective interoperability with, and access for the purposes of interoperability to, the same operating system, hardware or software features, regardless of whether those features are part of the operating system, as are available to, or used by, that gatekeeper when providing such services.",
+      "parentId": "article-6"
+    }
+  ]
+}

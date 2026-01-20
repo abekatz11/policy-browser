@@ -1,0 +1,89 @@
+{
+  "policyId": "eu-dma-2022",
+  "items": [
+    {
+      "id": "comm-eff-2022-dma",
+      "title": "The EU's Digital Markets Act: A Primer",
+      "author": "Electronic Frontier Foundation",
+      "authorType": "advocacy",
+      "date": "2022-09-15",
+      "sourceUrl": "https://www.eff.org/deeplinks/2022/09/eus-digital-markets-act-primer",
+      "stance": "supportive",
+      "excerpt": "The DMA represents a significant shift in how regulators approach Big Tech. By designating specific platforms as 'gatekeepers' and imposing concrete obligations, the EU moves away from lengthy antitrust proceedings toward proactive regulation.",
+      "linkedSections": ["article-1", "article-3", "article-5", "article-6"],
+      "tags": ["interoperability", "gatekeepers", "regulation"]
+    },
+    {
+      "id": "comm-google-2023-compliance",
+      "title": "Our approach to DMA compliance",
+      "author": "Google",
+      "authorType": "industry",
+      "date": "2024-03-06",
+      "sourceUrl": "https://blog.google/around-the-globe/google-europe/complying-with-the-digital-markets-act/",
+      "stance": "mixed",
+      "excerpt": "We support the DMA's goals of expanding choice for consumers and business users. At the same time, we have concerns about certain requirements that may create security risks or degrade user experience. We are implementing changes while seeking clarification on several provisions.",
+      "linkedSections": ["article-6-para-3", "article-6-para-4", "article-6-para-5"],
+      "tags": ["compliance", "sideloading", "security", "default-apps"]
+    },
+    {
+      "id": "comm-bruegel-2023-enforcement",
+      "title": "Making the Digital Markets Act work: enforcement and institutional design",
+      "author": "Bruegel",
+      "authorType": "academic",
+      "date": "2023-02-28",
+      "sourceUrl": "https://www.bruegel.org/policy-brief/making-digital-markets-act-work-enforcement-and-institutional-design",
+      "stance": "neutral",
+      "excerpt": "The effectiveness of the DMA will depend critically on enforcement capacity. The Commission faces resource constraints and may need to prioritize among the many obligations. We recommend establishing clear enforcement priorities and building technical expertise.",
+      "linkedSections": ["article-1-para-1", "chapter-2", "article-3"],
+      "tags": ["enforcement", "institutions", "resources"]
+    },
+    {
+      "id": "comm-ccia-2022-concerns",
+      "title": "DMA Implementation: Technical Challenges and Unintended Consequences",
+      "author": "Computer & Communications Industry Association",
+      "authorType": "industry",
+      "date": "2022-11-10",
+      "sourceUrl": "https://ccianet.org/",
+      "stance": "critical",
+      "excerpt": "While we support the goals of open markets, certain DMA provisions may have unintended negative consequences for security, privacy, and innovation. The interoperability requirements in Article 6 and 7 risk creating vulnerabilities that bad actors could exploit.",
+      "linkedSections": ["article-6-para-4", "article-6-para-7"],
+      "tags": ["security", "interoperability", "implementation"]
+    },
+    {
+      "id": "comm-beuc-2024-enforcement",
+      "title": "One Year of the DMA: Consumer Perspective",
+      "author": "BEUC (European Consumer Organisation)",
+      "authorType": "advocacy",
+      "date": "2024-11-01",
+      "sourceUrl": "https://www.beuc.eu/",
+      "stance": "supportive",
+      "excerpt": "The DMA has already delivered tangible benefits for consumers, from easier browser choice to improved app store competition. However, enforcement must remain vigilant to prevent gatekeepers from circumventing their obligations through technical or design choices.",
+      "linkedSections": ["article-5-para-2", "article-6-para-3", "article-6-para-6"],
+      "tags": ["consumers", "enforcement", "choice-screens"]
+    },
+    {
+      "id": "comm-oxford-2023-global",
+      "title": "The Global Ripple Effects of the Digital Markets Act",
+      "author": "Oxford Internet Institute",
+      "authorType": "academic",
+      "date": "2023-06-20",
+      "sourceUrl": "https://www.oii.ox.ac.uk/",
+      "stance": "neutral",
+      "excerpt": "The DMA is influencing digital regulation worldwide, with jurisdictions from Japan to Brazil examining similar frameworks. This 'Brussels effect' demonstrates the EU's regulatory influence but also raises questions about global interoperability of different regulatory regimes.",
+      "linkedSections": ["article-1-para-2", "recital-1"],
+      "tags": ["global", "brussels-effect", "harmonization"]
+    },
+    {
+      "id": "comm-stanford-2024-interop",
+      "title": "Interoperability Mandates: Promise and Peril",
+      "author": "Stanford Law School Center for Internet and Society",
+      "authorType": "academic",
+      "date": "2024-02-15",
+      "sourceUrl": "https://cyberlaw.stanford.edu/",
+      "stance": "mixed",
+      "excerpt": "Article 6 and 7's interoperability requirements are among the DMA's most ambitious provisions. While they could unlock significant competitive benefits, implementation details will determine whether they achieve their goals without compromising security or enabling harmful use cases.",
+      "linkedSections": ["article-6-para-7"],
+      "tags": ["interoperability", "messaging", "security"]
+    }
+  ]
+}
